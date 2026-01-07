@@ -1,0 +1,92 @@
+[
+    {
+        "id": "STU-1001",
+        "name": "harsh Sharma",
+        "email": "harsh.sharma@example.com",
+        "age": 20,
+        "course": "Computer Science",
+        "year": 2,
+        "status": "ACTIVE"
+    },
+    {
+        "id": "STU-1002",
+        "name": "Ananya Patel",
+        "email": "ananya.patel@example.com",
+        "age": 21,
+        "course": "Information Technology",
+        "year": 3,
+        "status": "ACTIVE"
+    },
+    {
+        "id": "STU-1003",
+        "name": "Rohit Verma",
+        "email": "rohit.verma@example.com",
+        "age": 22,
+        "course": "Mechanical Engineering",
+        "year": 4,
+        "status": "INACTIVE"
+    },
+    {
+        "id": "STU-1004",
+        "name": "Priya Singh",
+        "email": "priya.singh@example.com",
+        "age": 19,
+        "course": "Electronics",
+        "year": 1,
+        "status": "ACTIVE"
+    },
+    {
+        "id": "STU-1005",
+        "name": "Kunal Mehta",
+        "email": "kunal.mehta@example.com",
+        "age": 21,
+        "course": "Civil Engineering",
+        "year": 3,
+        "status": "ACTIVE"
+    },
+    {
+        "id": "STU-1006",
+        "name": "Sneha Iyer",
+        "email": "sneha.iyer@example.com",
+        "age": 20,
+        "course": "Computer Science",
+        "year": 2,
+        "status": "ACTIVE"
+    },
+    {
+        "id": "STU-1007",
+        "name": "Aditya Rao",
+        "email": "aditya.rao@example.com",
+        "age": 22,
+        "course": "Electrical Engineering",
+        "year": 4,
+        "status": "INACTIVE"
+    },
+    {
+        "id": "STU-1008",
+        "name": "Neha Gupta",
+        "email": "neha.gupta@example.com",
+        "age": 19,
+        "course": "Business Administration",
+        "year": 1,
+        "status": "ACTIVE"
+    },
+    {
+        "id": "STU-1009",
+        "name": "Rahul Khanna",
+        "email": "rahul.khanna@example.com",
+        "age": 23,
+        "course": "Computer Applications",
+        "year": 4,
+        "status": "ACTIVE"
+    },
+    {
+        "id": "STU-1010",
+        "name": "Pooja Nair",
+        "email": "pooja.nair@example.com",
+        "age": 21,
+        "course": "Data Science",
+        "year": 3,
+        "status": "ACTIVE"
+    }
+]
